@@ -1,7 +1,7 @@
 {
   "repo": "",
   "prima_colectare": "",
-  "ultima_actualizare": "2026-12-13T20:56:54Z",
+  "ultima_actualizare": "2026-12-15T00:38:47Z",
   "zilnic": {
     "2026-03-01": {
       "clones_total": 4,
@@ -6731,7 +6731,11 @@
           "vizite": 1,
           "vizitatori_unici": 1
         }
-      ]
+      ],
+      "clones_total": 20,
+      "clones_unice": 13,
+      "views_total": 1,
+      "views_unice": 1
     },
     "2026-12-13": {
       "stars": 24,
@@ -6754,11 +6758,38 @@
           "vizite": 1,
           "vizitatori_unici": 1
         }
+      ],
+      "clones_total": 29,
+      "clones_unice": 18,
+      "views_total": 2,
+      "views_unice": 1
+    },
+    "2026-12-15": {
+      "stars": 24,
+      "forks": 3,
+      "watchers": 2,
+      "open_issues": 0,
+      "referrers": [
+        {
+          "sursa": "Google",
+          "vizite": 10,
+          "vizitatori_unici": 6
+        },
+        {
+          "sursa": "github.com",
+          "vizite": 4,
+          "vizitatori_unici": 4
+        },
+        {
+          "sursa": "hubinteligent.org",
+          "vizite": 2,
+          "vizitatori_unici": 2
+        }
       ]
     }
   },
   "releases": {
-    "2.9.5": 4,
+    "2.9.5": 5,
     "2.9.4": 4,
     "2.9.3": 6,
     "2.9.2": 4,
